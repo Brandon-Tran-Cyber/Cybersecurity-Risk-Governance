@@ -22,3 +22,9 @@ Asset value $400,000 × exposure factor 50% = SLE $200,000. ARO 0.25 gives ALE $
 Prioritize restricting exposed payment data and rotating privileged credentials. Review retention obligations before secure deletion; disable obsolete protocols, restore firewall protections, and review vendor controls. Temporary acceptance of SMB signing risk requires authorized approval and review. No fixes claimed implemented.
 
 Evidence: Module-7-Tran.docx. Sensitive records and identifiers withheld.
+
+## Technical evidence
+
+![Redacted screenshot from the December 2026 Module 7 academic audit. The weighted score is 7/77 (approximately 9%); 10 of 12 checks failed. This is a simulated baseline assessment, not a formal compliance certification.](../northgate-audit.png)
+
+*Redacted screenshot from the December 2026 Module 7 academic audit. The weighted score is 7/77 (approximately 9%); 10 of 12 checks failed. This is a simulated baseline assessment, not a formal compliance certification.*
