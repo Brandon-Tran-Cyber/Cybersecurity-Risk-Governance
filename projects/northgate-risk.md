@@ -28,3 +28,13 @@ Evidence: Module-7-Tran.docx. Sensitive records and identifiers withheld.
 ![Redacted screenshot from the December 2026 Module 7 academic audit. The weighted score is 7/77 (approximately 9%); 10 of 12 checks failed. This is a simulated baseline assessment, not a formal compliance certification.](../northgate-audit.png)
 
 *Redacted screenshot from the December 2026 Module 7 academic audit. The weighted score is 7/77 (approximately 9%); 10 of 12 checks failed. This is a simulated baseline assessment, not a formal compliance certification.*
+
+## Baseline interpretation and treatment
+
+The worksheet identifies four high-severity configuration failures: SMBv1, absent lockout threshold, disabled domain firewall and excessive service-account privileges. The data scan identified seven files with sensitive-data pattern matches. The weighted score is not the percentage of checks passed; ten of twelve checks failed.
+
+## Proposed validation and accountability
+
+Prioritize restricting exposed payment data and privileged credentials, then address legacy protocols, authentication and firewall policy. Assign accountable owners, confirm business dependencies, preserve required records, and repeat the same baseline checks after changes. Vendor risk and temporary acceptance require documented approval and review.
+
+The quantitative scenario compares expected annual losses before and after mitigation. The estimated reduction is $40,000 annually, less $12,000 mitigation cost, yielding $28,000 net estimated benefit. These values depend on assumed event frequencies and are not actual savings.
